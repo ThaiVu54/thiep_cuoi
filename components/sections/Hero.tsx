@@ -31,7 +31,7 @@ export function Hero() {
         <div className="divider" />
 
         {/* Date */}
-        <p className="font-serif text-base text-ink">{formatDateVN(siteConfig.weddingDate)}</p>
+        {/* <p className="font-serif text-base text-ink">{formatDateVN(siteConfig.weddingDate)}</p> */}
 
         {/* Message */}
         <p className="mx-auto mt-4 max-w-xs text-sm text-ink-muted">{siteConfig.invitationMessage}</p>

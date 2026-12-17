@@ -108,11 +108,11 @@ export function InvitationPageClient({ guestName, guestSlug }: InvitationPageCli
         </section>
 
         {/* Program / Timeline */}
-        <section id="program">
+        {/* <section id="program">
           <RevealOnScroll>
             <Program />
           </RevealOnScroll>
-        </section>
+        </section> */}
 
         {/* Event Info */}
         <section id="event">

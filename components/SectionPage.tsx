@@ -19,7 +19,7 @@ export type SectionId =
   | "calendar"
   | "countdown"
   | "invitation"
-  | "program"
+  // | "program"
   | "event"
   | "gallery"
   | "location"
@@ -36,7 +36,7 @@ const SECTION_RENDERERS: Record<SectionId, (args: RenderArgs) => ReactNode> = {
   calendar: () => <Calendar />,
   countdown: () => <Countdown />,
   invitation: ({ guestName }) => <Invitation guestName={guestName} />,
-  program: () => <Program />,
+  // program: () => <Program />,
   event: () => <EventInfo />,
   gallery: () => <Gallery />,
   location: () => <LocationMap />,

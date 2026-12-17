@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
   <rect width="1200" height="630" fill="url(#bg)"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="64" fill="#9f1239" font-family="serif">Wedding Cover</text>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="64" fill="#9f1239" font-family="serif">Wedding Invitation</text>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#ffe4ec"/>

@@ -131,7 +131,7 @@ export function RsvpForm({ guestName, guestSlug }: RsvpFormProps) {
         </form>
         <StaggerItem>
           <p className="mt-6 text-xs italic text-ink-muted">
-            Vui lòng xác nhận tham dự trước ngày 15/11/2026
+            Vui lòng xác nhận tham dự trước ngày 28/12/2026
           </p>
         </StaggerItem>
       </div>
