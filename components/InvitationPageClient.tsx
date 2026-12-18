@@ -16,7 +16,6 @@ import { GiftBox } from "@/components/sections/GiftBox";
 import { Hero } from "@/components/sections/Hero";
 import { Invitation } from "@/components/sections/Invitation";
 import { LocationMap } from "@/components/sections/LocationMap";
-import { Program } from "@/components/sections/Program";
 import { RsvpForm } from "@/components/sections/RsvpForm";
 import { Wishes } from "@/components/sections/Wishes";
 import { siteConfig } from "@/config/site.config";
@@ -104,13 +103,6 @@ export function InvitationPageClient({ guestName, guestSlug }: InvitationPageCli
         <section id="invitation">
           <RevealOnScroll>
             <Invitation guestName={guestName} />
-          </RevealOnScroll>
-        </section>
-
-        {/* Program / Timeline */}
-        <section id="program">
-          <RevealOnScroll>
-            <Program />
           </RevealOnScroll>
         </section>
 

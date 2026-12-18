@@ -8,7 +8,6 @@ import { GiftBox } from "@/components/sections/GiftBox";
 import { Hero } from "@/components/sections/Hero";
 import { Invitation } from "@/components/sections/Invitation";
 import { LocationMap } from "@/components/sections/LocationMap";
-import { Program } from "@/components/sections/Program";
 import { RsvpForm } from "@/components/sections/RsvpForm";
 import { Wishes } from "@/components/sections/Wishes";
 import { db } from "@/lib/db";
@@ -19,7 +18,6 @@ export type SectionId =
   | "calendar"
   | "countdown"
   | "invitation"
-  | "program"
   | "event"
   | "gallery"
   | "location"
@@ -36,7 +34,6 @@ const SECTION_RENDERERS: Record<SectionId, (args: RenderArgs) => ReactNode> = {
   calendar: () => <Calendar />,
   countdown: () => <Countdown />,
   invitation: ({ guestName }) => <Invitation guestName={guestName} />,
-  program: () => <Program />,
   event: () => <EventInfo />,
   gallery: () => <Gallery />,
   location: () => <LocationMap />,
