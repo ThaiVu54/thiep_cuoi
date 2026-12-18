@@ -1,8 +1,7 @@
-import { redirect } from "next/navigation";
+import { SectionPage } from "@/components/SectionPage";
 
 type PageProps = { searchParams: { g?: string } };
 
-// Section "program" đã bị tắt, điều hướng về trang chủ
 export default function Page({ searchParams }: PageProps) {
-  redirect(searchParams.g ? `/${searchParams.g}` : "/");
+  return <SectionPage id="program" guestSlug={searchParams.g} />;
 }

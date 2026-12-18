@@ -11,7 +11,7 @@ export const siteConfig: SiteConfig = {
     father: "Ông Ngô Văn Dương",
     mother: "Bà Ngô Thị Hải",
   },
-  weddingDate: "2027-01-02T11:00:00+07:00",
+  weddingDate: "2027-01-03T11:00:00+07:00",
   venueName: "Trung Tâm Hội Nghị Hạnh Phúc",
   invitationTitle: "Trân trọng kính mời",
   invitationMessage:
@@ -55,7 +55,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "Tiệc Cưới",
-      date: "2027-01-02T11:00:00+07:00",
+      date: "2027-01-03T11:15:00+07:00",
       address: "Tổ dân phố Giáp 3, xã Quỹ Nhất, Ninh Bình",
       mapUrl: "https://byvn.net/V40b",
       mapEmbedUrl: "https://www.google.com/maps?q=20.0506377,106.1707825&z=17&output=embed",
