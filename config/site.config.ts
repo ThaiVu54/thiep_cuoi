@@ -39,10 +39,10 @@ export const siteConfig: SiteConfig = {
   gallery: [
     "/images/gallery/_MEL3432.jpg",
     "/images/gallery/_MEL3808.jpg",
-    "/images/gallery/_MEL8054.jpg",
+    "/images/gallery/_MEL3442.jpg",
     "/images/gallery/_MEL8177.jpg",
-    "/images/gallery/_MEL8669.jpg",
-    "/images/gallery/_MEL8492.jpg",
+    "/images/gallery/_MEL8082.jpg",
+    "/images/gallery/_MEL8000.jpg",
   ],
   events: [
     {
